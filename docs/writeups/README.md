@@ -3,7 +3,7 @@
 ## Intro
 
 Welcome to my collection of Capture The Flag (CTF) writeups.
-Here you’ll find detailed explanations of the challenges I’ve solved.
+Here you'll find detailed explanations of the challenges I've solved.
 
 The goal of these writeups is to:
 
@@ -13,7 +13,7 @@ The goal of these writeups is to:
 
 - Keep track of useful techniques and tools for future reference
 
-Whether you are a beginner curious about CTFs or an experienced player looking for alternative approaches, I hope you’ll find these writeups helpful.
+Whether you are a beginner curious about CTFs or an experienced player looking for alternative approaches, I hope you'll find these writeups helpful.
 
 ## Sections
 

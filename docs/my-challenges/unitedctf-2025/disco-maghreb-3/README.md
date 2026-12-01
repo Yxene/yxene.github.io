@@ -18,4 +18,4 @@ The shop also offers access to the lyrics of its songs. However, make sure this 
 
 ## Solution
 
-Solution of the challenge can be found [here](solution/).
+Solution of the challenge can be found [here](solution/README.md).

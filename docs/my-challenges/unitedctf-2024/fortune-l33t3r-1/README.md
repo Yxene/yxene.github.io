@@ -16,7 +16,7 @@ In a small dark alley of the park, you come across an old fortune-telling machin
 
 ## Solution
 
-La solution du défi peut être trouvée [ici](solution/).
+La solution du défi peut être trouvée [ici](solution/README.md).
 
 
 

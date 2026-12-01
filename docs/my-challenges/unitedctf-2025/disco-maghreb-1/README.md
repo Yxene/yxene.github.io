@@ -18,4 +18,4 @@ For this introductory challenge to MCP, feel free to use the Python library [Fas
 
 ## Solution
 
-Solution of the challenge can be found [here](solution/).
+Solution of the challenge can be found [here](solution/README.md).

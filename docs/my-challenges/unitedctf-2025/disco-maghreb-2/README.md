@@ -18,4 +18,4 @@ You now have access to the store's directory and can discover some of the great 
 
 ## Solution
 
-Solution of the challenge can be found [here](solution/).
+Solution of the challenge can be found [here](solution/README.md).

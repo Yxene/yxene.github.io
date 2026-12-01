@@ -21,4 +21,4 @@ docker build -t concealed-warehouse . && docker run --rm -p 5000:5000 --name con
 
 ## Solution
 
-Solution of the challenge can be found [here](solution/).
+Solution of the challenge can be found [here](solution/README.md).

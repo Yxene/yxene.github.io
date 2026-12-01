@@ -16,7 +16,7 @@ After your success, the old fortune-telling machine seems to regain its vigor! I
 
 ## Solution
 
-La solution du défi peut être trouvée [ici](solution/).
+La solution du défi peut être trouvée [ici](solution/README.md).
 
 
 

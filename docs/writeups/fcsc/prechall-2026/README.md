@@ -2,7 +2,7 @@
 
 ## Writeup EN
 
-:flag_fr: *French writeup below*
+:flag_fr: [*French writeup below*](#writeup-fr)
 
 > To keep you entertained until the launch of the FCSC 2026 on April 3, 2026, at 2:00 PM, we're offering another teaser challenge this year! It consists of three challenges to be solved in sequence, starting with the clue provided below. Solving all three challenges will earn you 1 symbolic point for the FCSC 2026, which will be displayed on the site as a 🔥 next to your username.
 

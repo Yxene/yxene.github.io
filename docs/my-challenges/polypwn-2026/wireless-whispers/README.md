@@ -20,4 +20,4 @@ Unfortunately, the traffic appears to be encrypted...
 
 ## Solution
 
-Solution of the challenge can be found [here](solution/).
+Solution of the challenge can be found [here](solution/README.md).

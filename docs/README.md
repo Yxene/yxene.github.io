@@ -13,7 +13,7 @@ hide:
 
     Here are some of my writeups for challenges from different platforms and CTF.
 
-    [:octicons-arrow-right-24: Go to my writeups](/writeups/)
+    [:octicons-arrow-right-24: Go to my writeups](writeups/README.md)
 
 -   :material-flag-outline: __My Challenges__
 
@@ -21,7 +21,7 @@ hide:
 
     Here are are the challenges I designed for several CTF.
 
-    [:octicons-arrow-right-24: Go to my challenges](/my-challenges/)
+    [:octicons-arrow-right-24: Go to my challenges](my-challenges/README.md)
 
 </div>
 

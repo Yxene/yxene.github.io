@@ -47,7 +47,7 @@ hide:
 
     [:octicons-arrow-right-24: Read the writeup](startup/README.md)
 
--   :material-chess-queen: __Startup__
+-   :material-chess-queen: __Publisher__
 
     ---
 

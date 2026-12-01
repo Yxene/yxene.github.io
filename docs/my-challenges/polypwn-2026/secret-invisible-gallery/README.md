@@ -18,4 +18,4 @@ What could be hiding **behind** it?
 
 ## Solution
 
-Solution of the challenge can be found [here](solution/).
+Solution of the challenge can be found [here](solution/README.md).
