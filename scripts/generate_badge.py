@@ -4,7 +4,7 @@ import requests
 from collections import Counter
 
 API_KEY = os.environ.get("ROOT_ME_API_KEY")
-AUTHOR_ID = os.environ.get("ROOT_ME_API_KEY", "612388")
+AUTHOR_ID = os.environ.get("ROOT_ME_API_KEY")
 BASE_URL = "https://api.www.root-me.org"
 COOKIES = {"api_key": API_KEY}
 
@@ -150,7 +150,7 @@ def render_svg(profile, total_per_cat, theme_name):
 
 def main():
     if not API_KEY:
-        raise ValueError("La variable d'environnement ROOTME_API_KEY est manquante.")
+        raise ValueError("La variable d'environnement ROOT_ME_API_KEY est manquante.")
 
     profile_data = fetch_profile()
     totals = fetch_all_challenges()
