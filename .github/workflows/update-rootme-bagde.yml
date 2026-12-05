@@ -1,0 +1,43 @@
+name: Update Root-Me SVG Badge
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-badge:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer les dépendances
+        run: pip install requests
+
+      - name: Générer le badge SVG Root-Me
+        env:
+          ROOTME_API_KEY: ${{ secrets.ROOTME_API_KEY }}
+          ROOTME_AUTHOR_ID: "612388"
+        run: python scripts/generate_badge.py
+
+      - name: Commiter et pousser le badge s'il a changé
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add assets/rootme-badge.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: mise à jour du badge Root-Me"
+            git push
+          else
+            echo "Aucun changement détecté sur le profil."
+          fi

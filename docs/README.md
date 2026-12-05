@@ -29,10 +29,10 @@ hide:
 
 ## Root Me Stats :simple-rootme:
 
-__[Check my profile here](https://www.root-me.org/Yxene)__
+__[Check my Root Me profile here :material-cursor-default-click:](https://www.root-me.org/Yxene)__
 
-![Root-me-stats](https://root-me-diff.vercel.app/rm-gh?nickname=Yxene&gstats=show&style=sunny#only-dark)
-![Root-me-stats](https://root-me-diff.vercel.app/rm-gh?nickname=Yxene&gstats=show&style=light#only-light)
+![Root-me-stats](assets/rootme-badge-dark.svg#only-dark)
+![Root-me-stats](assets/rootme-badge-light.svg#only-light)
 
 ## Other results :material-podium:
 
