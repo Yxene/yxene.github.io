@@ -155,6 +155,7 @@ def main():
     profile_data = fetch_profile()
     totals = fetch_all_challenges()
 
+    os.makedirs("docs/assets", exist_ok=True)
     for theme_name in ("light", "dark"):
         svg_content = render_svg(profile_data, totals, theme_name)
         output_path = f"docs/assets/rootme-badge-{theme_name}.svg"
