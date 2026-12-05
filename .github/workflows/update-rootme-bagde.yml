@@ -34,7 +34,8 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add assets/rootme-badge.svg
+          git add docs/assets/rootme-badge-light.svg
+          git add docs/assets/rootme-badge-dark.svg
           if ! git diff --staged --quiet; then
             git commit -m "chore: mise à jour du badge Root-Me"
             git push
