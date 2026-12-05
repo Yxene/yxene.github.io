@@ -26,8 +26,8 @@ jobs:
 
       - name: Générer le badge SVG Root-Me
         env:
-          ROOTME_API_KEY: ${{ secrets.ROOT_ME_API_KEY }}
-          ROOTME_AUTHOR_ID: "612388"
+          ROOT_ME_API_KEY: ${{ secrets.ROOT_ME_API_KEY }}
+          ROOT_ME_AUTHOR_ID: "612388"
         run: python scripts/generate_badge.py
 
       - name: Commiter et pousser le badge s'il a changé
