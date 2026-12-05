@@ -4,7 +4,7 @@ import requests
 from collections import Counter
 
 API_KEY = os.environ.get("ROOT_ME_API_KEY")
-AUTHOR_ID = os.environ.get("ROOT_ME_API_KEY")
+AUTHOR_ID = os.environ.get("ROOT_ME_AUTHOR_ID")
 BASE_URL = "https://api.www.root-me.org"
 COOKIES = {"api_key": API_KEY}
 
