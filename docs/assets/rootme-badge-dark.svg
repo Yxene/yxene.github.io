@@ -1,0 +1,101 @@
+<svg width="460" height="446" viewBox="0 0 460 446" xmlns="http://www.w3.org/2000/svg">
+    <rect width="460" height="446" rx="10" fill="#1e2129" stroke="#323746" stroke-width="1.5"/>
+
+    <!-- En-tête -->
+    <text x="20" y="34" fill="#ffb300" font-size="20" font-weight="bold" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Root-Me - Yxène</text>
+
+    <!-- Statistiques globales -->
+    <g transform="translate(20, 52)">
+        <rect width="130" height="50" rx="6" fill="#272b36" stroke="#323746" stroke-width="1"/>
+        <text x="65" y="19" text-anchor="middle" fill="#9aa5b8" font-size="11" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">CLASSEMENT</text>
+        <text x="65" y="40" text-anchor="middle" fill="#eceff4" font-size="17" font-weight="bold" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">#965</text>
+
+        <rect x="145" width="130" height="50" rx="6" fill="#272b36" stroke="#323746" stroke-width="1"/>
+        <text x="210" y="19" text-anchor="middle" fill="#9aa5b8" font-size="11" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">POINTS</text>
+        <text x="210" y="40" text-anchor="middle" fill="#eceff4" font-size="17" font-weight="bold" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">6405</text>
+
+        <rect x="290" width="130" height="50" rx="6" fill="#272b36" stroke="#323746" stroke-width="1"/>
+        <text x="355" y="19" text-anchor="middle" fill="#9aa5b8" font-size="11" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">CHALLENGES</text>
+        <text x="355" y="40" text-anchor="middle" fill="#eceff4" font-size="17" font-weight="bold" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">272</text>
+    </g>
+
+    <!-- Détail par catégorie -->
+    
+        <g transform="translate(20, 124)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Web - Serveur</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="133" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">76% (74/97)</text>
+        </g>
+        
+        <g transform="translate(20, 152)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Web - Client</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="96" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">55% (23/42)</text>
+        </g>
+        
+        <g transform="translate(20, 180)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Cryptanalyse</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="86" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">49% (37/75)</text>
+        </g>
+        
+        <g transform="translate(20, 208)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Réseau</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="100" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">57% (20/35)</text>
+        </g>
+        
+        <g transform="translate(20, 236)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Forensic</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="60" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">34% (21/62)</text>
+        </g>
+        
+        <g transform="translate(20, 264)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">App - Système</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="19" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">11% (10/93)</text>
+        </g>
+        
+        <g transform="translate(20, 292)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">App - Script</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="79" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">45% (15/33)</text>
+        </g>
+        
+        <g transform="translate(20, 320)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Cracking</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="52" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">30% (21/70)</text>
+        </g>
+        
+        <g transform="translate(20, 348)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Programmation</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="72" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">41% (12/29)</text>
+        </g>
+        
+        <g transform="translate(20, 376)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Stéganographie</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="94" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">54% (13/24)</text>
+        </g>
+        
+        <g transform="translate(20, 404)">
+            <text x="0" y="13" fill="#eceff4" font-size="13.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">Réaliste</text>
+            <rect x="142" y="3" width="175" height="11" rx="5.5" fill="#343948"/>
+            <rect x="142" y="3" width="94" height="11" rx="5.5" fill="#ffb300"/>
+            <text x="328" y="13" fill="#9aa5b8" font-size="12.5" font-family="Roboto, -apple-system, BlinkMacSystemFont, sans-serif">54% (26/48)</text>
+        </g>
+        
+</svg>
